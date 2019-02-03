@@ -7,7 +7,7 @@ The most well-known "useless machines" are those inspired by Marvin Minsky's des
 ![pic1](https://i.ytimg.com/vi/sC8sxy9vP_w/maxresdefault.jpg)
 
 ## SOURCES
- blogs,youtubes,technical websites
+ Blogs,Youtubes,Technical websites
 
 ## Existing solutions
 ### 1.Captain Jules Useless Machine:
