@@ -68,13 +68,61 @@ The useless machine is also used as an entertainment purpose for kids.these mach
 
 13.jumper wire
 
+## DESCRIPTION ABOUT COMPONENTS USED
+
+### 1.IR Sensor
+An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
+
+![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
+
+### 2.DC motor
+
+The Useless Machine consists of a actuator driven by a DC geared motor, two switches and a battery pack (not shown).Most small DC motors are high speed, low torque and won't have enough power to flip the toggle switch.  So a GEAR system is needed to REDUCE the speed and INCREASE the torque.
+
+![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg)
+
+### 3.Potentiometer
+
+The Potentiometer is an electric instrument that used to measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells. It can also use as a variable resistor in most of the applications. These potentiometers are used in huge quantities in the manufacture of electronics equipment that provides a way of adjusting electronic circuits so that the correct outputs are obtained. Although their most obvious use must be for volume controls on radios and other electronic equipment used for audio.
+
+![](https://qph.fs.quoracdn.net/main-qimg-6547ca0a9b76e4e00fb2327181f663dc.webp)
+
+### 4.Servo motor
+
+Servo implies an error sensing feedback control which is utilized to correct the performance of a system. It also requires a generally sophisticated controller, often a dedicated module designed particularly for use with servomotors. Servo motors are DC motors that allows for precise control of angular position. They are actually DC motors whose speed is slowly lowered by the gears. The servo motors usually have a revolution cutoff from 90° to 180°. A few servo motors also have revolution cutoff of 360° or more. But servo motors do not rotate constantly. Their rotation is limited in between the fixed angles.
+
+The servo motor is actually an assembly of four things: a normal DC motor, a gear reduction unit, a position-sensing device and a control circuit. The DC motor is connected with a gear mechanism which provides feedback to a position sensor which is mostly a potentiometer. From the gear box, the output of the motor is delivered via servo spline to the servo arm. For standard servo motors, the gear is normally made up of plastic whereas for high power servos, the gear is made up of metal.
+
+A servo motor consists of three wires- a black wire connected to ground, a white/yellow wire connected to control unit and a red wire connected to power supply.
+
+![](https://www.orientalmotor.com/images/servo-motors/servo-motor-structure.jpg)
+
+### 5.Jumper wire
+
+
+
+
+
+
+
+
+
 
 ## REFERENCES
 
+https://www.instructables.com/id/How-to-build-another-useless-machine-easy-to-make-/
 
+https://hackaday.com/2018/08/17/multi-switch-useless-box-is-useless-in-multiple-ways/
 
+https://www.thinkgeek.com/product/1522/
 
+https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
+http://frivolousengineering.com/uselessmachineexplained.htm
+
+https://www.elprocus.com/potentiometer-construction-working-and-applications/
+
+https://www.elprocus.com/servo-motor/
 
 
 
