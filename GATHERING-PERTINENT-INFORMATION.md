@@ -121,16 +121,20 @@ https://www.youtube.com/watch?v=-PqcCjFaf3I
 
 https://www.youtube.com/watch?v=uUtAQnKdkY0
 
+## Estimated cost
 
-
-
-
-
-
-
-
-
-
+S.NO|COMPONENTS|COST(RS)
+-|-|-
+1|aurduino mega+cable|930
+2|IR sensor|60
+3|Gear DC motor|170
+4|Relay module|140
+5|Breadboard|90
+6|Servo motor|170
+7|Stepper motor|250
+8|jumper wire|60
+9|Adapter|200
+10|Resistor Box|35
 
 ## REFERENCES
 
