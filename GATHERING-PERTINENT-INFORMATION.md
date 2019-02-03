@@ -99,6 +99,19 @@ A servo motor consists of three wires- a black wire connected to ground, a white
 
 ### 5.Jumper wire
 
+Jumper wires are used for making connections between items on your breadboard and your Arduino’s header pins.
+
+![](https://cdn.solarbotics.com/products/photos/0044041262b3ac74afe434653a898da2/45030-IMG_6230wht.jpg?w=375)
+
+### 6.Bread board
+
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
+
+![](https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SX425_.jpg)
+
+
+
+
 
 
 
@@ -124,7 +137,7 @@ https://www.elprocus.com/potentiometer-construction-working-and-applications/
 
 https://www.elprocus.com/servo-motor/
 
-
+http://wiring.org.co/learning/tutorials/breadboard/
 
 
 
