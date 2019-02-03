@@ -35,6 +35,36 @@ It’s a smart first electronics build. The compulsively switching brain of this
 
 ![](https://hackadaycom.files.wordpress.com/2018/08/useless1.jpg?w=800&zoom=2)
 
+### 3.useless machine using toys
+   
+The useless machine is also used as an entertainment purpose for kids.these machines includes some toys like animal
+
+![](https://images-na.ssl-images-amazon.com/images/I/61hdqw1C%2BUL._SX679_.jpg)
+
+## COMPONENTS NEEDED FOR OUR PROJECT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
 
 
 
