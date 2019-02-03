@@ -4,3 +4,5 @@
 
 The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own "off" switch. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple "useless machines".
 
+![pic1](https://i.ytimg.com/vi/sC8sxy9vP_w/maxresdefault.jpg)
+
