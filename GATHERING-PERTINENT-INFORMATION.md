@@ -42,6 +42,35 @@ The useless machine is also used as an entertainment purpose for kids.these mach
 ![](https://images-na.ssl-images-amazon.com/images/I/61hdqw1C%2BUL._SX679_.jpg)
 
 ## COMPONENTS NEEDED FOR OUR PROJECT
+1.Arduino mego+Cable
+
+2.IR sensor
+
+3.DC motor
+
+4.Channel relay
+
+5.Potentiometer
+
+6.Breadboard
+
+7.Wire Striper
+
+8.Single strand wire
+
+9.LED assorted color
+
+10.Toy servo SG90
+
+11.Stepper motor 28BYJ48
+
+12.Stepper motor driver
+
+13.jumper wire
+
+
+## REFERENCES
+
 
 
 
