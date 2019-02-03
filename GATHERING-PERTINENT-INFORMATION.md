@@ -121,6 +121,8 @@ https://www.youtube.com/watch?v=-PqcCjFaf3I
 
 https://www.youtube.com/watch?v=uUtAQnKdkY0
 
+https://makezine.com/2012/12/23/most-useless-machine-advanced-edition/
+
 ## Estimated cost
 
 S.NO|COMPONENTS|COST(RS)
