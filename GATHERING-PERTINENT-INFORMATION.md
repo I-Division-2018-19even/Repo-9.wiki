@@ -107,8 +107,19 @@ Jumper wires are used for making connections between items on your breadboard an
 
 A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. The metal strips are laid out as shown below. Note that the top and bottom rows of holes are connected horizontally and split in the middle while the remaining holes are connected vertically.
 
+
 ![](https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SX425_.jpg)
 
+## DIY Projects
+   some of the relatable videos regarding our project:
+
+https://youtu.be/wNSz-KCOxB4
+
+https://www.youtube.com/watch?v=kWip--0hRCI
+
+https://www.youtube.com/watch?v=-PqcCjFaf3I
+
+https://www.youtube.com/watch?v=uUtAQnKdkY0
 
 
 
@@ -138,6 +149,7 @@ https://www.elprocus.com/potentiometer-construction-working-and-applications/
 https://www.elprocus.com/servo-motor/
 
 http://wiring.org.co/learning/tutorials/breadboard/
+
 
 
 
