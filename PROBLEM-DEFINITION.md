@@ -61,7 +61,7 @@ interactive|1|1|0|****|2
 3. Light weight
 4. Cost
 
-### List of objectives, Problem definition version 1.1
+### Problem definition version 1.1
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable.
 
@@ -75,7 +75,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
 
-### List of functions, Problem definition 1.3
+### Problem definition 1.3
 
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
