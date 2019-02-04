@@ -96,7 +96,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 
 1. Machine should respond quickly.
 
-2.User friendly.
+2. User friendly.
 
 ### Problem definition 1.3
 
