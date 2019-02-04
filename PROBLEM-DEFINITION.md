@@ -24,7 +24,7 @@ Sl.No.|Questions such as|This question helps the designer to|Answers
 4|What other specifications do you need?|Client's objectives|Safe , easy to use and portable
 5|What shape it should have?|constraints|cuboid
 6|What should be the size of machine?|constraints|10"*15"*10"
-7|What should be the weight of the machine?|constraints|easy to carry
+7|What should be the weight of the machine?|constraints|easy to carry with weight less than 4kg
 8|What should be the cost of machine|constraints|should not exceed Rs.4000
 9|What other extra features do you need?|Functions|audio and comics
 10|How the machine should respond?|Functions|quick response
