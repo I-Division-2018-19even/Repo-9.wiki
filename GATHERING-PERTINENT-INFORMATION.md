@@ -138,6 +138,8 @@ https://makezine.com/2012/12/23/most-useless-machine-advanced-edition/
 
 6. https://youtu.be/eLtUB8ncEnA
 
+7. https://youtu.be/sC8sxy9vP_w
+
 
 ## Estimated cost
 
