@@ -63,10 +63,13 @@ interactive|1|1|0|****|2
 
 ### List of objectives
 
-1.Machine should be entertaining 
-2.should relief stress
-3.Machine should be Interactive
-4.safe to use,portable
+1. Machine should be entertaining
+ 
+2. should relief stress
+
+3. Machine should be Interactive
+
+4. safe to use,portable
 
 
 ### Problem definition version 1.1
