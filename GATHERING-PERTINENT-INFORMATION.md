@@ -189,8 +189,11 @@ Fig [9]https://cdn.solarbotics.com/products/photos/0044041262b3ac74afe434653a898
 
 Fig [10]https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SX425_.jpg
 
+schematic circuit diagram for single switch useless machine:
 https://www.instructables.com/id/How-to-build-another-useless-machine-easy-to-make-/
 
+
+multiple switch useless machine:(2nd existing solution)
 https://hackaday.com/2018/08/17/multi-switch-useless-box-is-useless-in-multiple-ways/
 
 https://www.thinkgeek.com/product/1522/
