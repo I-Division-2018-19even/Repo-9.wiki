@@ -49,8 +49,8 @@ Sl.No.|Observation and from Lit.Survey|Requirements
 
 Objectives|safety|light weight|entertainment|interactive|score
 -|-|-|-|-|-
-safety|****|0|1|0|0
-light weight|0|****|0|0|1
+safety|****|1|0|0|1
+light weight|0|****|0|0|0
 entertainment|1|1|****|1|3
 interactive|1|1|0|****|2
 
