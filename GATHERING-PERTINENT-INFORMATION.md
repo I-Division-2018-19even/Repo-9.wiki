@@ -5,6 +5,7 @@
 The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own "off" switch. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple "useless machines".
 
 ![pic1](https://i.ytimg.com/vi/sC8sxy9vP_w/maxresdefault.jpg)
+Fig [1]
 
 ## SOURCES
  Blogs,Youtubes,Technical websites
@@ -25,6 +26,7 @@ Batteries: 2 x AA (not included)
 Dimensions: approx. 5" x 3.5" x 3.5" (to top of switch)
 
 ![](https://www.thinkgeek.com/images/products/zoom/1522_captain_jules_useless_box.gif)
+Fig [2]
 
 ### 2.MULTIPLE SWITCH USELESS MACHINE
 
@@ -34,12 +36,14 @@ a useless box, in which you flip a switch that activates a servo that pops out a
 It’s a smart first electronics build. The compulsively switching brain of this is an ATmega328 driving an A4988 stepper motor driver, with one stepper moving the finger mechanism and the other moving the finger along a rail to reach each switch in turn. 
 
 ![](https://hackadaycom.files.wordpress.com/2018/08/useless1.jpg?w=800&zoom=2)
+fig [3]
 
 ### 3.useless machine using toys
    
 The useless machine is also used as an entertainment purpose for kids.these machines includes some toys like animal
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61hdqw1C%2BUL._SX679_.jpg)
+Fig [4]
 
 ## COMPONENTS NEEDED FOR OUR PROJECT
 1.Arduino mego+Cable
@@ -74,18 +78,21 @@ The useless machine is also used as an entertainment purpose for kids.these mach
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received.
 
 ![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
+Fig [5]
 
 ### 2.DC motor
 
 The Useless Machine consists of a actuator driven by a DC geared motor, two switches and a battery pack (not shown).Most small DC motors are high speed, low torque and won't have enough power to flip the toggle switch.  So a GEAR system is needed to REDUCE the speed and INCREASE the torque.
 
 ![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg)
+Fig [6]
 
 ### 3.Potentiometer
 
 The Potentiometer is an electric instrument that used to measure the EMF (electro motive force) of a given cell, the internal resistance of a cell. And also it is used to compare EMFs of different cells. It can also use as a variable resistor in most of the applications. These potentiometers are used in huge quantities in the manufacture of electronics equipment that provides a way of adjusting electronic circuits so that the correct outputs are obtained. Although their most obvious use must be for volume controls on radios and other electronic equipment used for audio.
 
 ![](https://qph.fs.quoracdn.net/main-qimg-6547ca0a9b76e4e00fb2327181f663dc.webp)
+Fig [7]
 
 ### 4.Servo motor
 
@@ -96,12 +103,14 @@ The servo motor is actually an assembly of four things: a normal DC motor, a gea
 A servo motor consists of three wires- a black wire connected to ground, a white/yellow wire connected to control unit and a red wire connected to power supply.
 
 ![](https://www.orientalmotor.com/images/servo-motors/servo-motor-structure.jpg)
+Fig [8]
 
 ### 5.Jumper wire
 
 Jumper wires are used for making connections between items on your breadboard and your Arduino’s header pins.
 
 ![](https://cdn.solarbotics.com/products/photos/0044041262b3ac74afe434653a898da2/45030-IMG_6230wht.jpg?w=375)
+Fig [9]
 
 ### 6.Bread board
 
@@ -139,6 +148,15 @@ S.NO|COMPONENTS|COST(RS)
 10|Resistor Box|35
 
 ## REFERENCES
+Fig [1]https://i.ytimg.com/vi/sC8sxy9vP_w/maxresdefault.jpg
+Fig [2]https://www.thinkgeek.com/images/products/zoom/1522_captain_jules_useless_box.gif
+Fig [3]https://hackadaycom.files.wordpress.com/2018/08/useless1.jpg?w=800&zoom=2
+Fig [4]https://images-na.ssl-images-amazon.com/images/I/61hdqw1C%2BUL._SX679_.jpg
+Fig [5]https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg
+Fig [6]https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg
+Fig [7]https://qph.fs.quoracdn.net/main-qimg-6547ca0a9b76e4e00fb2327181f663dc.webp
+Fig [8]https://www.orientalmotor.com/images/servo-motors/servo-motor-structure.jpg
+Fig [9]https://cdn.solarbotics.com/products/photos/0044041262b3ac74afe434653a898da2/45030-IMG_6230wht.jpg?w=375
 
 https://www.instructables.com/id/How-to-build-another-useless-machine-easy-to-make-/
 
