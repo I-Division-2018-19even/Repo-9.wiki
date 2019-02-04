@@ -76,22 +76,32 @@ interactive|1|1|0|****|2
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable.
 
+
 ### List of constraints 
 
 1. Cost of machine should not exceed rupees four thousand.
+
 2. Size of machine should be 10"*15"*10".
-3. Shape of the machine should be cuboidal. 
+
+3. Shape of the machine should be cuboidal.
+
+4. Easy to carry for company employees. 
 
 ### Problem definition version 1.2
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
 
 
+### List of functions
+
+1. Machine should respond quickly.
+
+2.User friendly.
 
 ### Problem definition 1.3
 
 
-Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
+Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
 
 
 
