@@ -21,7 +21,7 @@ Sl.No.|Questions such as|This question helps the designer to|Answers
 1|How the machine should be?|Client's objectives|Interactive
 2|In what way the useless machine is used?|Client's objectives|stress relief
 3|what do you expect from the useless machine?|Client's objectives|Entertainment
-4|What other specifications do you need?|Client's objectives|Safe and easy to use
+4|What other specifications do you need?|Client's objectives|Safe , easy to use and portable
 5|What shape it should have?|constraints|rectangle
 6|What should be the size of machine?|constraints|10"*15"*10"
 7|What should be the weight of the machine?|constraints|easy to carry
