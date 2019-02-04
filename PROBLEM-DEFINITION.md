@@ -43,13 +43,13 @@ Sl.No.|Observation and from Lit.Survey|Requirements
 1. Interactive
 2. Light weight
 3. Entertainment
-4. Cost
+4. safety
 
 ### Pair-wise comparison chart (PCC)
 
-Objectives|cost|light weight|entertainment|interactive|score
+Objectives|safety|light weight|entertainment|interactive|score
 -|-|-|-|-|-
-cost|****|0|0|0|0
+safety|****|0|0|0|0
 light weight|1|****|0|0|1
 entertainment|1|1|****|1|3
 interactive|1|1|0|****|2
@@ -59,17 +59,8 @@ interactive|1|1|0|****|2
 1. Entertainment 
 2. Interactive
 3. Light weight
-4. Cost
+4. safety
 
-### List of objectives
-
-1. Machine should be entertaining
- 
-2. should relief stress
-
-3. Machine should be Interactive
-
-4. safe to use,portable
 
 
 ### Problem definition version 1.1
@@ -81,7 +72,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 
 1. Cost of machine should not exceed rupees four thousand.
 
-2. Size of machine should be 10"*15"*10".
+2. Size of machine should be 10"x15"x10".
 
 3. Shape of the machine should be cuboidal.
 
@@ -89,7 +80,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 
 ### Problem definition version 1.2
 
-Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
+Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
 
 
 ### List of functions
@@ -101,7 +92,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 ### Problem definition 1.3
 
 
-Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
+Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
 
 
 
