@@ -80,7 +80,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 
 ### Problem definition version 1.2
 
-Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
+Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be cuboid in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
 
 
 ### List of functions
@@ -92,7 +92,7 @@ Design an innovative useless machine as an entertainment source in a company wor
 ### Problem definition 1.3
 
 
-Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
+Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be cuboid in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
 
 
 
