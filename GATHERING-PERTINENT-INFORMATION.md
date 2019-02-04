@@ -119,26 +119,37 @@ A breadboard is a solderless device for temporary prototype with electronics and
 
 ![](https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SX425_.jpg)
 
+Fig [10]
+
 ## DIY Projects
    some of the relatable videos regarding our project:
+
 1.Single switch useless box with audio
+
 https://youtu.be/wNSz-KCOxB4
 
 2.Most useless machine single switch
+
 https://www.youtube.com/watch?v=kWip--0hRCI
 
 3.Moody useless machine
+
 https://www.youtube.com/watch?v=-PqcCjFaf3I
 
 4.Different type of responces by useless machine
+
 https://www.youtube.com/watch?v=uUtAQnKdkY0
 
 5.
 https://makezine.com/2012/12/23/most-useless-machine-advanced-edition/
 
-6. https://youtu.be/eLtUB8ncEnA
+6.Advanced useless machine
 
-7. https://youtu.be/sC8sxy9vP_w
+ https://youtu.be/eLtUB8ncEnA
+
+7.Leave me alone box
+
+ https://youtu.be/sC8sxy9vP_w
 
 
 ## Estimated cost
@@ -166,6 +177,7 @@ Fig [6]https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploa
 Fig [7]https://qph.fs.quoracdn.net/main-qimg-6547ca0a9b76e4e00fb2327181f663dc.webp
 Fig [8]https://www.orientalmotor.com/images/servo-motors/servo-motor-structure.jpg
 Fig [9]https://cdn.solarbotics.com/products/photos/0044041262b3ac74afe434653a898da2/45030-IMG_6230wht.jpg?w=375
+Fig [10]https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SX425_.jpg
 
 https://www.instructables.com/id/How-to-build-another-useless-machine-easy-to-make-/
 
