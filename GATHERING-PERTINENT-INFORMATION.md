@@ -43,6 +43,7 @@ fig [3]
 The useless machine is also used as an entertainment purpose for kids.these machines includes some toys like animal
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61hdqw1C%2BUL._SX679_.jpg)
+
 Fig [4]
 
 ## COMPONENTS NEEDED FOR OUR PROJECT
