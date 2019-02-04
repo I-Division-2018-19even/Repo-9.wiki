@@ -140,7 +140,8 @@ https://www.youtube.com/watch?v=-PqcCjFaf3I
 
 https://www.youtube.com/watch?v=uUtAQnKdkY0
 
-5.
+5.Most useless machine advanced edition
+
 https://makezine.com/2012/12/23/most-useless-machine-advanced-edition/
 
 6.Advanced useless machine
@@ -169,14 +170,23 @@ S.NO|COMPONENTS|COST(RS)
 
 ## REFERENCES
 Fig [1]https://i.ytimg.com/vi/sC8sxy9vP_w/maxresdefault.jpg
+
 Fig [2]https://www.thinkgeek.com/images/products/zoom/1522_captain_jules_useless_box.gif
+
 Fig [3]https://hackadaycom.files.wordpress.com/2018/08/useless1.jpg?w=800&zoom=2
+
 Fig [4]https://images-na.ssl-images-amazon.com/images/I/61hdqw1C%2BUL._SX679_.jpg
+
 Fig [5]https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg
+
 Fig [6]https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg
+
 Fig [7]https://qph.fs.quoracdn.net/main-qimg-6547ca0a9b76e4e00fb2327181f663dc.webp
+
 Fig [8]https://www.orientalmotor.com/images/servo-motors/servo-motor-structure.jpg
+
 Fig [9]https://cdn.solarbotics.com/products/photos/0044041262b3ac74afe434653a898da2/45030-IMG_6230wht.jpg?w=375
+
 Fig [10]https://images-na.ssl-images-amazon.com/images/I/91Sb6QABcZL._SX425_.jpg
 
 https://www.instructables.com/id/How-to-build-another-useless-machine-easy-to-make-/
