@@ -22,7 +22,7 @@ Sl.No.|Questions such as|This question helps the designer to|Answers
 2|In what way the useless machine is used?|Client's objectives|stress relief
 3|what do you expect from the useless machine?|Client's objectives|Entertainment
 4|What other specifications do you need?|Client's objectives|Safe , easy to use and portable
-5|What shape it should have?|constraints|rectangle
+5|What shape it should have?|constraints|cuboid
 6|What should be the size of machine?|constraints|10"*15"*10"
 7|What should be the weight of the machine?|constraints|easy to carry
 8|What should be the cost of machine|constraints|should not exceed Rs.4000
