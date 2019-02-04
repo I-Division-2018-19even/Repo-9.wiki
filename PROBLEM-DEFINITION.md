@@ -24,7 +24,7 @@ Sl.No.|Questions such as|This question helps the designer to|Answers
 4|What other specifications do you need?|Client's objectives|Safe , easy to use and portable
 5|What shape it should have?|constraints|cuboid
 6|What should be the size of machine?|constraints|10"*15"*10"
-7|What should be the weight of the machine?|constraints|easy to carry with weight less than 4kg
+7|What should be the weight of the machine?|constraints|easy to carry 
 8|What should be the cost of machine|constraints|should not exceed Rs.4000
 9|What other extra features do you need?|Functions|audio and comics
 10|How the machine should respond?|Functions|quick response
@@ -61,6 +61,14 @@ interactive|1|1|0|****|2
 3. Light weight
 4. Cost
 
+### List of objectives
+
+1.Machine should be entertaining 
+2.should relief stress
+3.Machine should be Interactive
+4.safe to use,portable
+
+
 ### Problem definition version 1.1
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable.
@@ -69,11 +77,13 @@ Design an innovative useless machine as an entertainment source in a company wor
 
 1. Cost of machine should not exceed rupees four thousand.
 2. Size of machine should be 10"*15"*10".
-3. Shape of the machine should be rectangle. 
+3. Shape of the machine should be cuboidal. 
 
 ### Problem definition version 1.2
 
 Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be rectangle in shape has the dimensions of 10"*15"*10" .And the cost of machine should not exceed rupees four thousand. It should be easy to carry, user friendly.
+
+
 
 ### Problem definition 1.3
 
