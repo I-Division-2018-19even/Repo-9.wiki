@@ -49,8 +49,8 @@ Sl.No.|Observation and from Lit.Survey|Requirements
 
 Objectives|safety|light weight|entertainment|interactive|score
 -|-|-|-|-|-
-safety|****|0|0|0|0
-light weight|1|****|0|0|1
+safety|****|0|1|0|0
+light weight|0|****|0|0|1
 entertainment|1|1|****|1|3
 interactive|1|1|0|****|2
 
@@ -58,8 +58,8 @@ interactive|1|1|0|****|2
 
 1. Entertainment 
 2. Interactive
-3. Light weight
-4. safety
+3. Safety
+4. Light
 
 
 
