@@ -57,6 +57,12 @@ A “Hand Spinner” is a device that you hold with your thumb and index finger 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGsbsCWaEEpCO--almJhSu26cllRxgIJHYdSA8CUUlHZkeOVMx)
 
+### 6.squishy stress toy
+
+Relieve Tension, Stress. Home, Travel and Office Use. Fun for Kids and Adults (Squishy) Relieve Built-Up Stress – These cute anti-stress balls let you squeeze, pull and squish them in your hands to help reduce stress, increase calm reduce tension and focus issues.
+
+![](https://www.dhresource.com/0x0s/f2-albu-g6-M01-28-18-rBVaR1s_OzCAeGKdAAUYX98Coyw269.jpg/squishy-mesh-stress-balls-non-toxic-rubber.jpg)
+
 ## COMPONENTS NEEDED FOR OUR PROJECT
 1.Arduino mego+Cable
 
