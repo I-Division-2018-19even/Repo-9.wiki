@@ -164,6 +164,10 @@ https://makezine.com/2012/12/23/most-useless-machine-advanced-edition/
 
  https://youtu.be/sC8sxy9vP_w
 
+8.Squishy stress toys
+
+  https://youtu.be/LWV2-NC7Vsk
+
 
 ## Estimated cost
 
