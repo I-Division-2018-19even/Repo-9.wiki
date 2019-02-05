@@ -45,6 +45,18 @@ The useless machine is also used as an entertainment purpose for kids.these mach
 
 Fig [4]
 
+### 4.Buzz magnets
+
+Buzz Magnets are two finely polished, high powered, oval shaped magnets. These super strong magnets are a ton of fun and you can do a lot of cool stunts with them. Toss each magnet into the air and they will create a buzzing sound as they connect.
+
+![](http://cdn.shopify.com/s/files/1/1342/5013/products/1787556_2_grande.jpg?v=1472082960)
+
+### 5.Spinners
+
+A “Hand Spinner” is a device that you hold with your thumb and index finger in the center bearing. They generally have 3 prongs that you spin with any finger as you grip it firmly in place. The hand spinner comes from ancient Tibetan meditation traditions. They believed that it had a calming effect on the mind, body, and soul. Spinning this tool allows your mind to become more focused on distracting habits, which in turn will slowly put your mind at ease and calm yourself down.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGsbsCWaEEpCO--almJhSu26cllRxgIJHYdSA8CUUlHZkeOVMx)
+
 ## COMPONENTS NEEDED FOR OUR PROJECT
 1.Arduino mego+Cable
 
