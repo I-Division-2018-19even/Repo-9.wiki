@@ -30,6 +30,18 @@ Again turn on switch|system repeats the same behavior.
 
 ## MORPHOLOGICAL CHART
 
+Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
+-|-|-|-|-|-
+1|Switch|Single pole single throw|Single pole double throw| Double pole single throw
+2|Sense|Capacitive  or resistive touch sensor|Digital|Analog|Radar sensor
+3|Identify switch|Biometric sensor|Pressure sensor|Ultrasonic transduser|Passive IR sensor44
+4|Open door|PIR sensor controlled door|Sliding door|Board pattern door|Automatic door
+5|Slide|Crank slider mechanism|Ball bearing slides|Servo motor|Synchronous slide
+6|Robotic arm|Polar|Cylindrical|Jointed arm|Cartesian
+7|Entertaining source|Digital display|Picking up pictures|LED'S
+8|Audio|Robotic voice|MP 3|Buzzer|Vibration  
+
+
 
 
 
