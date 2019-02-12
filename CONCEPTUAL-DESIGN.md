@@ -16,10 +16,15 @@
 
 ## USER INTERACTION-SYSTEM BEHAVIOR TABLE
 
+
 User interaction|System behavior
 -|-
 Turn on switch|sense the switch,command sent to robotic arm to of the switch,Arm turns off the switch.
 Again turn on switch|system repeats the same behavior.
+
+
+## GLASS BOX REPRESENTATION
+
 
 
 
