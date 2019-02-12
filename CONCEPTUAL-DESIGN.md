@@ -14,5 +14,12 @@
 7. Every flip of the switch will also make comic reaction for entertaining.
 8. Flip of the switch will also play audio.
 
+## 
+USER INTERACTION-SYSTEM BEHAVIOR TABLE
+
+User interaction|System behavior
+-|-
+Turn on switch|sense the switch,command sent to robotic arm to of the switch,Arm turns off the switch
+Again turn on switch|system repeats the same behavior
 
 
