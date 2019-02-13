@@ -19,7 +19,7 @@
 
 User interaction|System behavior
 -|-
-Turn on switch|sense the switch,command sent to robotic arm to off the switch,Arm turns off the switch.
+Turn on switch|sense the switch,command sent to robotic arm to of the switch,Arm turns off the switch.
 Again turn on switch|system repeats the same behavior.
 
 ## FUCTIONAL TREE
@@ -41,7 +41,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 3|Identify switch|Biometric sensor|Pressure sensor|Ultrasonic transduser|Passive IR sensor44
 4|Open door|PIR sensor controlled door|Sliding door|Board pattern door|Automatic door
 5|Slide|Crank slider mechanism|Ball bearing slides|Servo motor|Synchronous slide
-6|Robotic arm movement|servo motor|Cylindrical|555 timer circuit|Cartesian
+6|Robotic arm|Polar|Cylindrical|Jointed arm|Cartesian
 7|Entertaining source|Digital display|Picking up pictures|LED'S
 8|Audio|Robotic voice|MP 3|Buzzer|Vibration  
 
@@ -51,20 +51,40 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 ### DESIGN IDEA-1:
 
 ![design idea 1](https://user-images.githubusercontent.com/46934871/52681177-f7aa2680-2f60-11e9-83a6-78a8eb7287e3.jpeg)
+## ADVANCED USELESS MACHINE WITH AUDIO AND MOODY PICTURES
+
+* Advanced 7 switches box
+* Robotic arm offs the switch and lifts the picture
+* Audio played for each flip of the switch
+* LED's indicate the position of the switch for which music is being played
+ 
 
 
 ### DESIGN IDEA-2:
 
 ![cd 2](https://user-images.githubusercontent.com/46934871/52681373-9cc4ff00-2f61-11e9-97bd-66b07215cdb6.jpeg)
-
+## USELESS MACHINE USING PRINTER
+* The printer is used to made useless machine.
+* Ribbon cable wires aids in actuating servo motor.
+* PID controller is used to move motor .
+* Code in arduino interrupts to read photo interrupter and calculates carriage position.
 
 ### DESIGN IDEA-3:
 
 ![CD 3](https://user-images.githubusercontent.com/46934871/52681472-e1e93100-2f61-11e9-9749-83e9de58e40d.jpeg)
+## USELESS MACHINE WITH SCISSOR LIFT
+* Arduino micro ,4x microservos are used.
+* Scissor lift is used for the main function to off the switch.Here sliding of scissor makes switch off.
+* Some interesting linkages and mechanisms are used to design this machine.
+* 2-stage sliding door are used to cover space.
 
 ### DESIGN IDEA-4:
 
 ![CD 4](https://user-images.githubusercontent.com/46934871/52681550-2aa0ea00-2f62-11e9-872f-010bfe15144b.jpeg)
+## DUAL USELESS MACHINE
+* Two sliding robotic arms are used to off the switches like a battle.
+* The energy required is more to operate two sliding arms.
+  
 
 
 
