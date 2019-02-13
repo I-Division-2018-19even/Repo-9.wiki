@@ -22,6 +22,10 @@ User interaction|System behavior
 Turn on switch|sense the switch,command sent to robotic arm to of the switch,Arm turns off the switch.
 Again turn on switch|system repeats the same behavior.
 
+## FUCTIONAL TREE
+
+![FUCTIONAL TREE](https://user-images.githubusercontent.com/46934871/52681012-72267680-2f60-11e9-8aa3-02bc71fcdbc0.jpeg)
+
 
 ## GLASS BOX REPRESENTATION
 
