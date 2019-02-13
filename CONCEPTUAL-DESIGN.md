@@ -20,23 +20,14 @@
 User interaction|System behavior
 -|-
 Turn on switch|sense the switch
--|-
-              |Identify switch 
--|-
-              |Read and send signal
--|-
-              |Open door
--|-
-              |Slide arm
--|-
-              |Move arm
--|-
-              |Arm off the switch,lift the picture
--|-
-              |Read signal
--|- 
-              |Play audio
--|-
+-|Identify switch 
+-|Read and send signal
+-|Open door
+-|Slide arm
+-|Move arm
+-|Arm off the switch,lift the picture
+-|Read signal
+-|Play audio
 Again turn on switch|system repeats the same behavior.
 
 ## FUCTIONAL TREE
