@@ -25,7 +25,7 @@ Turn on switch|sense the switch
 -|Open door
 -|Slide arm
 -|Move arm
--|Arm off the switch,lift the picture
+-|Arm will lift the picture and OFF the switch
 -|Read signal
 -|Play audio
 Again turn on switch|system repeats the same behavior.
