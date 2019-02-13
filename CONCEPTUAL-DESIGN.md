@@ -95,6 +95,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 * Two sliding robotic arms are used to off the switches like a battle.
 * The energy required is more to operate two sliding arms.
+* Display can be used for other features.
   
 
 
