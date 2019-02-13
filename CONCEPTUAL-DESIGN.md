@@ -46,6 +46,9 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 8|Audio|Robotic voice|MP 3|Buzzer|Vibration  
 
 
+## DESIGN IDEAS
+
+
 
 
 
