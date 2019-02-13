@@ -58,6 +58,11 @@ DESIGN IDEA-2:
 ![cd 2](https://user-images.githubusercontent.com/46934871/52681373-9cc4ff00-2f61-11e9-97bd-66b07215cdb6.jpeg)
 
 
+DESIGN IDEA-3:
+
+![CD 3](https://user-images.githubusercontent.com/46934871/52681472-e1e93100-2f61-11e9-9749-83e9de58e40d.jpeg)
+
+
 
 
 
