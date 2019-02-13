@@ -67,7 +67,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 ### DESIGN IDEA-2:
-###  USELESS MACHINE USING PRINTER
+###  DUAL USELESS MACHINE
 ![cd 2](https://user-images.githubusercontent.com/46934871/52681373-9cc4ff00-2f61-11e9-97bd-66b07215cdb6.jpeg)
 
 * The printer is used to made useless machine.
@@ -90,7 +90,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 ### DESIGN IDEA-4:
-###  DUAL USELESS MACHINE
+###  USELESS MACHINE USING PRINTER
 ![CD 4](https://user-images.githubusercontent.com/46934871/52681550-2aa0ea00-2f62-11e9-872f-010bfe15144b.jpeg)
 
 * Two sliding robotic arms are used to off the switches like a battle.
