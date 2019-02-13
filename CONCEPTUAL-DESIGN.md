@@ -51,6 +51,8 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 DESIGN IDEA-1:
 
 
+![design idea 1](https://user-images.githubusercontent.com/46934871/52681177-f7aa2680-2f60-11e9-83a6-78a8eb7287e3.jpeg)
+
 
 
 
