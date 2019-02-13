@@ -29,7 +29,7 @@ Again turn on switch|system repeats the same behavior.
 
 ## GLASS BOX REPRESENTATION
 
-
+![GLASS BOX](https://user-images.githubusercontent.com/46934871/52684536-98eaaa00-2f6c-11e9-927a-ed1fcab3fbf6.png)
 
 ## MORPHOLOGICAL CHART
 
