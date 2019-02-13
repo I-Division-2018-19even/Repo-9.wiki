@@ -65,10 +65,9 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 ## DESIGN IDEAS
 
 ### DESIGN IDEA-1:
-
-![design idea 1](https://user-images.githubusercontent.com/46934871/52681177-f7aa2680-2f60-11e9-83a6-78a8eb7287e3.jpeg)
 ###  ADVANCED USELESS MACHINE WITH AUDIO AND MOODY PICTURES
 
+![design idea 1](https://user-images.githubusercontent.com/46934871/52681177-f7aa2680-2f60-11e9-83a6-78a8eb7287e3.jpeg)
 * Advanced 7 switches box
 * Robotic arm offs the switch and lifts the picture
 * Audio played for each flip of the switch
@@ -77,9 +76,8 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 ### DESIGN IDEA-2:
-
-![cd 2](https://user-images.githubusercontent.com/46934871/52681373-9cc4ff00-2f61-11e9-97bd-66b07215cdb6.jpeg)
 ###  USELESS MACHINE USING PRINTER
+![cd 2](https://user-images.githubusercontent.com/46934871/52681373-9cc4ff00-2f61-11e9-97bd-66b07215cdb6.jpeg)
 
 * The printer is used to made useless machine.
 * Ribbon cable wires aids in actuating servo motor.
@@ -89,9 +87,9 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 ### DESIGN IDEA-3:
+###  USELESS MACHINE WITH SCISSOR LIFT
 
 ![CD 3](https://user-images.githubusercontent.com/46934871/52681472-e1e93100-2f61-11e9-9749-83e9de58e40d.jpeg)
-###  USELESS MACHINE WITH SCISSOR LIFT
 
 * Arduino micro ,4x microservos are used.
 * Scissor lift is used for the main function to off the switch.Here sliding of scissor makes switch off.
@@ -101,9 +99,8 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 
 ### DESIGN IDEA-4:
-
-![CD 4](https://user-images.githubusercontent.com/46934871/52681550-2aa0ea00-2f62-11e9-872f-010bfe15144b.jpeg)
 ###  DUAL USELESS MACHINE
+![CD 4](https://user-images.githubusercontent.com/46934871/52681550-2aa0ea00-2f62-11e9-872f-010bfe15144b.jpeg)
 
 * Two sliding robotic arms are used to off the switches like a battle.
 * The energy required is more to operate two sliding arms.
