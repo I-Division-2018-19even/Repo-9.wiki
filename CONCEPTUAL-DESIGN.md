@@ -41,7 +41,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 3|Identify switch|Biometric sensor|Pressure sensor|Ultrasonic transduser|Passive IR sensor44
 4|Open door|PIR sensor controlled door|Sliding door|Board pattern door|Automatic door
 5|Slide|Crank slider mechanism|Ball bearing slides|Servo motor|Synchronous slide
-6|Robotic arm|Polar|Cylindrical|Jointed arm|Cartesian
+6|Robotic arm movement|servo motor|Cylindrical|555 timer circuit|Cartesian
 7|Entertaining source|Digital display|Picking up pictures|LED'S
 8|Audio|Robotic voice|MP 3|Buzzer|Vibration  
 
