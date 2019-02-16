@@ -19,8 +19,27 @@ sl no| Sub system name
 **Spatial interaction**|0|0|0
 
 ## Explanation 
-### Between Transmitting unit and Entertaining unit:
-     Transmission of electrical energy and data from Transmitting unit to Entertaining unit.
-### Between Transmitting unit and sliding unit
-### Transmitting unit
-  
+
+Between Transmitting unit and Entertaining unit:  Transmission of electrical energy and data from Transmitting unit to Entertaining unit.
+
+Between Transmitting unit and sliding unit:  Transmission of electrical energy and data from Transmitting unit to sliding unit.
+
+Between Transmitting unit and Door and arm unit: Transmission of electrical energy and data from Transmitting unit to Door and arm unit
+
+
+  **Sub system 2**
+
+-|sub system 1|sub system 3|sub system 4
+-|-|-|-
+**Energy interaction**|1|0|0
+**Data interaction**|1|0|0
+**Material interaction**|0|0|0
+**Spatial interaction**|0|0|0
+
+##  Explanation 
+
+Between Entertaining unit and Transmitting unit: There is energy and data interaction between the units.
+
+Between Entertaining unit and sliding unit: No interaction between the units.
+
+Between Entertaining unit and Door and arm unit: No interaction between the units.
