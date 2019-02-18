@@ -67,7 +67,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 ### DESIGN IDEA-2:
 
 
-
+![D2](https://user-images.githubusercontent.com/46934871/52945834-a9e65180-3398-11e9-8c81-3cb230a755a2.jpg)
 
 
 
