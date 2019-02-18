@@ -59,7 +59,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 ###  ADVANCED USELESS MACHINE WITH AUDIO AND MOODY PICTURES
 
 
-
+![D1](https://user-images.githubusercontent.com/46934871/52945795-8d4a1980-3398-11e9-8eb4-7f5d07b343a2.jpg)
 * Advanced 7 switches box
 * Robotic arm offs the switch and lifts the picture
 * Audio played for each flip of the switch
