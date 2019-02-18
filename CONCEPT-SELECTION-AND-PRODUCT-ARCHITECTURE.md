@@ -12,42 +12,42 @@ Objectives|Weightage
 -|-
 Entertainment|8
 Interactive|7
-Safety|5
-Light weight|4
+Safety|4
+Light weight|3
 
 
 ## PUGH CHART:
 
 Objectives|weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
-Entertainment|8||||
-Interactive|7||||
-Safety|5||||
-Light weight|4||||
-Score(+)|||||
-Score(-)|||||
-Total|||||
+Entertainment|8|0|DATUM|0|+
+Interactive|7|0|DATUM|0|0
+Safety|4|+|DATUM|+|-
+Light weight|3|0|DATUM|+|+
+Score(+)|-|4|DATUM|7|11
+Score(-)|-|0|DATUM|0|4
+Total|-|4|DATUM|7|7
 
-### The Best Concept selected is:
+### The Best Concept selected is: DESIGN IDEA 3 and DESIGN IDEA 4
 
 ## Justifications:
 
 Design idea no.|Objective|score given|Justification
 -|-|-|-
-1|Entertainment||
--|Interactive||
+1|Entertainment|0|Because the entertaining unit is same as that of DATUM
+-|Interactive|0|Interaction with the user is same as that of DATUM
 -|Safety||
 -|Light weight||
 2|Entertainment||
 -|Interactive||
 -|Safety||
 -|Light weight||
-3|Entertainment||
--|Interactive||
+3|Entertainment|0|Because the entertaining unit is same as that of DATUM
+-|Interactive|0|Interaction with the user is same as that of DATUM
 -|Safety||
 -|Light weight||
-4|Entertainment||
--|Interactive||
+4|Entertainment|0|Because the entertaining unit is same as that of DATUM
+-|Interactive|+|Visible sliding switch 
 -|Safety||
 -|Light weight||
 
