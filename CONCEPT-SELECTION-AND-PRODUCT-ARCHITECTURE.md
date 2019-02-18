@@ -1,3 +1,42 @@
+## Weights assigned to prioritized objectives:
+
+1. Entertainment
+2. Interactive
+3. Safety
+4. Light weight
+
+
+## Assign weightage for stated objectives
+
+Objectives|Weightage
+-|-
+Entertainment|8
+Interactive|7
+Safety|5
+Light weight|4
+
+
+## PUGH CHART:
+
+Objectives|weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
+-|-|-|-|-|-
+Entertainment|8||||
+Interactive|7||||
+Safety|5||||
+Light weight|4||||
+Score(+)|||||
+Score(-)|||||
+Total|||||
+
+
+
+
+
+
+
+
+
+
 ## Clustering of sub function and function int to sub system in Glass box
 
 
