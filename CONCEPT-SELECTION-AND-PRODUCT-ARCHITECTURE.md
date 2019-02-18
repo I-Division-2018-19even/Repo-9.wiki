@@ -38,10 +38,10 @@ Design idea no.|Objective|score given|Justification
 -|Interactive|0|Interaction with the user is same as that of DATUM
 -|Safety|+|slider crank mechanism of sliding is more safer than rack and pinion
 -|Light weight|0|approx. both the machines weighs same
-2|Entertainment||
--|Interactive||
--|Safety||
--|Light weight||
+2|Entertainment||DATUM
+-|Interactive||DATUM
+-|Safety||DATUM
+-|Light weight||DATUM
 3|Entertainment|0|Because the entertaining unit is same as that of DATUM
 -|Interactive|0|Interaction with the user is same as that of DATUM
 -|Safety|+|belt drive plays safer sliding than rack and pinion
