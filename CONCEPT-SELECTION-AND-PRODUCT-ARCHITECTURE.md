@@ -12,7 +12,7 @@ Objectives|Weightage
 -|-
 Entertainment|8
 Interactive|7
-Safety|4
+Safety|5
 Light weight|3
 
 
@@ -22,13 +22,13 @@ Objectives|weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
 Entertainment|8|0|DATUM|0|+
 Interactive|7|0|DATUM|0|0
-Safety|4|+|DATUM|+|-
+Safety|5|+|DATUM|+|-
 Light weight|3|0|DATUM|+|+
-Score(+)|-|4|DATUM|7|11
-Score(-)|-|0|DATUM|0|4
-Total|-|4|DATUM|7|7
+Score(+)|-|5|DATUM|8|11
+Score(-)|-|0|DATUM|0|5
+Total|-|5|DATUM|8|6
 
-### The Best Concept selected is: DESIGN IDEA 3 and DESIGN IDEA 4
+### The Best Concept selected is: DESIGN IDEA 3 
 
 ## Justifications:
 
@@ -36,20 +36,20 @@ Design idea no.|Objective|score given|Justification
 -|-|-|-
 1|Entertainment|0|Because the entertaining unit is same as that of DATUM
 -|Interactive|0|Interaction with the user is same as that of DATUM
--|Safety||
--|Light weight||
+-|Safety|+|slider crank mechanism of sliding is more safer than rack and pinion
+-|Light weight|0|approx. both the machines weighs same
 2|Entertainment||
 -|Interactive||
 -|Safety||
 -|Light weight||
 3|Entertainment|0|Because the entertaining unit is same as that of DATUM
 -|Interactive|0|Interaction with the user is same as that of DATUM
--|Safety||
--|Light weight||
-4|Entertainment|0|Because the entertaining unit is same as that of DATUM
--|Interactive|+|Visible sliding switch 
--|Safety||
--|Light weight||
+-|Safety|+|belt drive plays safer sliding than rack and pinion
+-|Light weight|+|small pulleys with timer belt and slider on light bars have less weight
+4|Entertainment|+|Visible sliding switch is more entertaining than DATUM
+-|Interactive|0|Interaction with the user is same as that of DATUM
+-|Safety|-|as sliding switches are on the box, it is less safer
+-|Light weight|+|belt drive is used to slide switch and fixed arm,so it is light weight
 
 
 
