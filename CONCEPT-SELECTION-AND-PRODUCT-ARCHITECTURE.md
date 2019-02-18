@@ -30,6 +30,8 @@ Total|-|5|DATUM|8|6
 
 ### The Best Concept selected is: DESIGN IDEA 3 
 
+![best design](https://user-images.githubusercontent.com/46934871/52944438-650ceb80-3395-11e9-8a38-c4f4fc7551ae.jpg)
+
 ## Justifications:
 
 Design idea no.|Objective|score given|Justification
