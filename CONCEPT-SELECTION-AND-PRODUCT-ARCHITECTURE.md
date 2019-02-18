@@ -28,6 +28,28 @@ Score(+)|||||
 Score(-)|||||
 Total|||||
 
+### The Best Concept selected is:
+
+## Justifications:
+
+Design idea no.|Objective|score given|Justification
+-|-|-|-
+1|Entertainment||
+-|Interactive||
+-|Safety||
+-|Light weight||
+2|Entertainment||
+-|Interactive||
+-|Safety||
+-|Light weight||
+3|Entertainment||
+-|Interactive||
+-|Safety||
+-|Light weight||
+4|Entertainment||
+-|Interactive||
+-|Safety||
+-|Light weight||
 
 
 
