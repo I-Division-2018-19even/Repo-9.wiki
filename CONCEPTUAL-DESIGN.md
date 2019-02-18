@@ -81,7 +81,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
   
 
-
+![D4](https://user-images.githubusercontent.com/46934871/52945930-e0bc6780-3398-11e9-9fcf-ee75fcbddae0.jpg)
 
 
 
