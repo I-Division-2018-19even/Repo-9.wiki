@@ -58,7 +58,8 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 ### DESIGN IDEA-1:
 ###  ADVANCED USELESS MACHINE WITH AUDIO AND MOODY PICTURES
 
-![design idea 1](https://user-images.githubusercontent.com/46934871/52681177-f7aa2680-2f60-11e9-83a6-78a8eb7287e3.jpeg)
+
+
 * Advanced 7 switches box
 * Robotic arm offs the switch and lifts the picture
 * Audio played for each flip of the switch
