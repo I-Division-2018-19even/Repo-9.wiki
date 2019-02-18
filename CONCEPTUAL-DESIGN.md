@@ -74,7 +74,7 @@ Sl.NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 
 ### DESIGN IDEA-3:
 
-
+![D3](https://user-images.githubusercontent.com/46934871/52945890-c84c4d00-3398-11e9-8622-1fb25ead71e2.jpg)
 
 
 ### DESIGN IDEA-4:
