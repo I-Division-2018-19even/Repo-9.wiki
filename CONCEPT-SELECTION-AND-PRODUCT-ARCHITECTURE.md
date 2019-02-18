@@ -70,7 +70,7 @@ sl no| Sub system name
 3|sliding unit
 4|Door and arm unit
 
-**Sub system 1**
+## Sub system 1:
 
 -|sub system 2|sub system 3|sub system 4
 -|-|-|-
@@ -79,7 +79,7 @@ sl no| Sub system name
 **Material interaction**|0|0|0
 **Spatial interaction**|0|0|0
 
-## Explanation 
+### Explanation:
 
 Between Transmitting unit and Entertaining unit:  Transmission of electrical energy and data from Transmitting unit to Entertaining unit.
 
@@ -88,7 +88,7 @@ Between Transmitting unit and sliding unit:  Transmission of electrical energy a
 Between Transmitting unit and Door and arm unit: Transmission of electrical energy and data from Transmitting unit to Door and arm unit
 
 
-  **Sub system 2**
+## Sub system 2:
 
 -|sub system 1|sub system 3|sub system 4
 -|-|-|-
@@ -97,7 +97,7 @@ Between Transmitting unit and Door and arm unit: Transmission of electrical ener
 **Material interaction**|0|0|0
 **Spatial interaction**|0|0|0
 
-##  Explanation 
+###  Explanation:
 
 Between Entertaining unit and Transmitting unit: There is energy and data interaction between the units.
 
@@ -105,7 +105,7 @@ Between Entertaining unit and sliding unit: No interaction between the units.
 
 Between Entertaining unit and Door and arm unit: No interaction between the units.
 
-**Sub system 3**
+## Sub system 3:
 
 -|sub system 1|sub system 2|sub system 4
 -|-|-|-
@@ -114,7 +114,7 @@ Between Entertaining unit and Door and arm unit: No interaction between the unit
 **Material interaction**|0|0|0
 **Spatial interaction**|0|0|1
 
-## Explanation 
+### Explanation: 
 
 Between sliding unit and Entertaining unit: There is energy and data interaction between the units.
 
@@ -123,7 +123,7 @@ Between sliding unit and Transmitting unit: No interaction between the units.
 Between sliding unit and Door and arm unit: Data interaction from slider to arm to off switch is possible and between sliding and arm movement i,e., spatial interaction is possible. 
 
 
-**Sub system 4**
+## Sub system 4:
 
 -|sub system 1|sub system 2|sub system 3
 -|-|-|-
@@ -132,7 +132,7 @@ Between sliding unit and Door and arm unit: Data interaction from slider to arm 
 **Material interaction**|0|0|0
 **Spatial interaction**|0|0|1
 
-
+### Explanation:
 Between door and arm unit and Transmiting unit: There is energy and data interaction between the units.
 
 Between door and arm unit and entertaining unit: No interaction between the units.
