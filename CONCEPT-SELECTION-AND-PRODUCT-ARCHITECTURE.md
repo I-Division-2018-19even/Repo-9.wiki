@@ -73,7 +73,9 @@ sl no| Sub system name
 3|Door and arm unit
 
 
-## Functional Tree v/s Component Hierarchy 
+## Functional Tree v/s Component Hierarchy
+
+ ![g](ch.bmp)
 
 Functions|Components
 -|-
