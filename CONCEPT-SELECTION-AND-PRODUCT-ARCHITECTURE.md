@@ -75,7 +75,8 @@ sl no| Sub system name
 
 ## Functional Tree v/s Component Hierarchy
 
- ![g](ch.bmp)
+
+ 
 
 Functions|Components
 -|-
