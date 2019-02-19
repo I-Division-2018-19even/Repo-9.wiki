@@ -68,10 +68,10 @@ Design idea no.|Objective|score given|Justification
 ## Identified subsystems list
 sl no| Sub system name
 -|-
-1|Transmitting unit
-2|Entertaining unit
-3|sliding unit
-4|Door and arm unit
+1|Transmission and entertaining unit
+2|Sliding unit
+3|Door and arm unit
+
 
 ## Functional Tree v/s Component Hierarchy 
 
@@ -88,69 +88,49 @@ Arm|Jointed arm
 
 ## Sub system 1:
 
--|sub system 2|sub system 3|sub system 4
--|-|-|-
-**Energy interaction**|1|1|1
-**Data interaction**|1|1|1
-**Material interaction**|0|0|0
-**Spatial interaction**|0|0|0
+-|sub system 2|sub system 3
+-|-|-
+**Energy interaction**|1|0
+**Data interaction**|1|0
+**Material interaction**|0|0
+**Spatial interaction**|0|0
 
 ### Explanation:
 
-Between Transmitting unit and Entertaining unit:  Transmission of electrical energy and data from Transmitting unit to Entertaining unit.
+Between Transmission and entertaining unit and Sliding unit: there is energy and data interaction between these two units.
 
-Between Transmitting unit and sliding unit:  Transmission of electrical energy and data from Transmitting unit to sliding unit.
-
-Between Transmitting unit and Door and arm unit: Transmission of electrical energy and data from Transmitting unit to Door and arm unit
+Between Transmission and entertaining unit and Door and arm unit: No interaction between these two units.
 
 
 ## Sub system 2:
 
--|sub system 1|sub system 3|sub system 4
--|-|-|-
-**Energy interaction**|1|0|0
-**Data interaction**|1|0|0
-**Material interaction**|0|0|0
-**Spatial interaction**|0|0|0
+-|sub system 1|sub system 3
+-|-|-
+**Energy interaction**|1|1
+**Data interaction**|1|1
+**Material interaction**|0|0
+**Spatial interaction**|0|0
 
 ###  Explanation:
 
-Between Entertaining unit and Transmitting unit: There is energy and data interaction between the units.
+Between Sliding unit and Transmission and entertaining unit: There is energy and data interaction between these two units.
 
-Between Entertaining unit and sliding unit: No interaction between the units.
+Between Sliding unit and Door and arm unit: There is energy and data interaction between these two units.
 
-Between Entertaining unit and Door and arm unit: No interaction between the units.
 
 ## Sub system 3:
 
--|sub system 1|sub system 2|sub system 4
--|-|-|-
-**Energy interaction**|1|0|0
-**Data interaction**|1|0|1
-**Material interaction**|0|0|0
-**Spatial interaction**|0|0|1
+-|sub system 1|sub system 2
+-|-|-
+**Energy interaction**|0|1
+**Data interaction**|0|1
+**Material interaction**|0|0
+**Spatial interaction**|0|0
 
 ### Explanation: 
 
-Between sliding unit and Entertaining unit: There is energy and data interaction between the units.
+Between Door and arm unit and Transmission and entertaining unit: No interaction between these two units.
 
-Between sliding unit and Transmitting unit: No interaction between the units.
-
-Between sliding unit and Door and arm unit: Data interaction from slider to arm to off switch is possible and between sliding and arm movement i,e., spatial interaction is possible. 
+Between Door and arm unit and sliding unit:  There is energy and data interaction between these two units.
 
 
-## Sub system 4:
-
--|sub system 1|sub system 2|sub system 3
--|-|-|-
-**Energy interaction**|1|0|0
-**Data interaction**|1|0|1
-**Material interaction**|0|0|0
-**Spatial interaction**|0|0|1
-
-### Explanation:
-Between door and arm unit and Transmiting unit: There is energy and data interaction between the units.
-
-Between door and arm unit and entertaining unit: No interaction between the units.
-
-Between Door and arm unit and Sliding unit: Data interaction and spatial interaction between slider and arm is possible. 
