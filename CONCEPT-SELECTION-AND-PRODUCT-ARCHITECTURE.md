@@ -29,8 +29,7 @@ Score(-)|-|0|DATUM|0|4
 Total|-|4|DATUM|7|6
 
 ### The Best Concept selected is: DESIGN IDEA 4 
-
-![best design](https://user-images.githubusercontent.com/46934871/52944438-650ceb80-3395-11e9-8a38-c4f4fc7551ae.jpg)
+![D4](https://user-images.githubusercontent.com/46934871/52945930-e0bc6780-3398-11e9-9fcf-ee75fcbddae0.jpg)
 
 ## Justifications:
 
