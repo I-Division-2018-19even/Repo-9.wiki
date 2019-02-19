@@ -26,7 +26,7 @@ Safety|4|+|DATUM|+|-
 Light weight|3|0|DATUM|+|+
 Score(+)|-|4|DATUM|7|12
 Score(-)|-|0|DATUM|0|4
-Total|-|4|DATUM|7|6
+Total|-|4|DATUM|7|8
 
 ### The Best Concept selected is: DESIGN IDEA 4 
 ![D4](https://user-images.githubusercontent.com/46934871/52945930-e0bc6780-3398-11e9-9fcf-ee75fcbddae0.jpg)
