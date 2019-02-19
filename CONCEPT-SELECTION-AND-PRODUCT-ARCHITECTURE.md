@@ -10,9 +10,9 @@
 
 Objectives|Weightage
 -|-
-Entertainment|8
+Entertainment|9
 Interactive|7
-Safety|5
+Safety|4
 Light weight|3
 
 
@@ -20,15 +20,15 @@ Light weight|3
 
 Objectives|weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4
 -|-|-|-|-|-
-Entertainment|8|0|DATUM|0|+
+Entertainment|9|0|DATUM|0|+
 Interactive|7|0|DATUM|0|0
-Safety|5|+|DATUM|+|-
+Safety|4|+|DATUM|+|-
 Light weight|3|0|DATUM|+|+
-Score(+)|-|5|DATUM|8|11
-Score(-)|-|0|DATUM|0|5
-Total|-|5|DATUM|8|6
+Score(+)|-|4|DATUM|7|12
+Score(-)|-|0|DATUM|0|4
+Total|-|4|DATUM|7|6
 
-### The Best Concept selected is: DESIGN IDEA 3 
+### The Best Concept selected is: DESIGN IDEA 4 
 
 ![best design](https://user-images.githubusercontent.com/46934871/52944438-650ceb80-3395-11e9-8a38-c4f4fc7551ae.jpg)
 
