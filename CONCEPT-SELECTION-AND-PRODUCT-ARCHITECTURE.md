@@ -66,7 +66,7 @@ Design idea no.|Objective|score given|Justification
 
 ## Identified subsystems list
 
-sl no| Sub system name|-
+sl no| Sub system name|responsibilities
 -|-|-
 1|control and chassis unit|Basavaraj W
 2|Switch and Sliding unit|Basavaraj S and Apurva
