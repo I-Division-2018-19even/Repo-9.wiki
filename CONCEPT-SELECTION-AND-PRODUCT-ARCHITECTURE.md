@@ -76,18 +76,6 @@ sl no| Sub system name
 ## Functional Tree v/s Component Hierarchy
 
 
- 
-
-Functions|Components
--|-
-Electrical Energy|Battery,Electrical Supply
-Sense|Ir Sensor
-Audio|SD card module, mini speaker, micro SD card, robotic voice
-Moody Picture Lift|Simple arm
-Sliding|Belt drive
-Positioning|IR Sensor
-Door|Tool box
-Arm|Jointed arm
 
 ## Sub system 1:
 
