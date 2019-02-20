@@ -75,6 +75,8 @@ sl no| Sub system name
 
 ## Functional Tree v/s Component Hierarchy
 
+![CH](https://user-images.githubusercontent.com/46929424/53061121-cd1d1800-34e2-11e9-8216-98f8f7df9e73.jpg)
+
 
 
 ## Sub system 1:
