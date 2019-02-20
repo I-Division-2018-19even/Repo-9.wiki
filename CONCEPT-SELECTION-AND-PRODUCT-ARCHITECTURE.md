@@ -65,11 +65,12 @@ Design idea no.|Objective|score given|Justification
 ![GB](https://user-images.githubusercontent.com/46948818/53064334-6e10d080-34ed-11e9-8c5c-a4005804b609.png)
 
 ## Identified subsystems list
-sl no| Sub system name
--|-
-1|Transmission and entertaining unit
-2|Sliding unit
-3|Door and arm unit
+
+sl no| Sub system name|-
+-|-|-
+1|control and chassis unit|Basavaraj W
+2|Switch and Sliding unit|Basavaraj S and Apurva
+3|Door and arm unit|Deepti and Dhaneshwari
 
 
 ## Functional Tree v/s Component Hierarchy
