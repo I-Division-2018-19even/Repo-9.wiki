@@ -12,6 +12,8 @@
 
 ### Door and Arm  unit:(Sub system 3)
 
+![ss](https://user-images.githubusercontent.com/46929424/54108623-72504f80-4402-11e9-993d-8fa2041a3587.png)
+
 
 
 ## CIRCUIT DIAGRAM:
