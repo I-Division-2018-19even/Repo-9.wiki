@@ -25,7 +25,7 @@
 
 ### Switch and Sliding unit:(Sub system 2)
 
-![CD 2](https://user-images.githubusercontent.com/46929424/54106743-1d5e0a80-43fd-11e9-8cf2-17296c933908.png)
+
 
 ### Door and Arm  unit:(Sub system 3)
 
