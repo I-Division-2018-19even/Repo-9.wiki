@@ -1,4 +1,5 @@
-## FLOW CHART
+
+## FLOW CHART:
 
 ### Controlling and Chasis unit:(Sub system 1)
 ![SS1](https://user-images.githubusercontent.com/46929424/54104537-4929c200-43f6-11e9-8ef5-d62328e49e23.png)
@@ -16,7 +17,7 @@
 
 ### Controlling and Chasis unit:(Sub system 1)
 
-
+![cd 1](https://user-images.githubusercontent.com/46929424/54106719-0cad9480-43fd-11e9-8a41-7da784df8ec0.png)
 
 
 ### Switch and Sliding unit:(Sub system 2)
