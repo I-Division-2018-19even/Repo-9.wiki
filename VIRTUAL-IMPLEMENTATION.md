@@ -12,9 +12,18 @@
 
 ![vv](https://user-images.githubusercontent.com/46929424/54473371-00f70f00-47fd-11e9-8f26-9265f06885a6.png)
 
-### Switch and Sliding unit:(Sub system 2)
+## Switch and Sliding unit:(Sub system 2)
+
+### 3D MODEL:
+
+
+### FLOW CHART:
 
 ![ff](https://user-images.githubusercontent.com/46929424/54473395-2ab03600-47fd-11e9-81e3-a4769ecb67d8.png)
+
+### CIRCUIT DIAGRAM:
+
+![aa](https://user-images.githubusercontent.com/46929424/54473383-10765800-47fd-11e9-92b8-477a42dfe0a1.png)
 
 ### Door and Arm  unit:(Sub system 3)
 
