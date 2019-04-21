@@ -30,7 +30,7 @@
 
 ## 3D MODEL:
 
-
+![gg](https://user-images.githubusercontent.com/46916540/56473758-41e1e380-648d-11e9-9f9d-36e66d6c9e16.png)
 
 ### FLOW CHART:
 
