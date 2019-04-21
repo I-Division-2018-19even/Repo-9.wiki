@@ -26,23 +26,16 @@
 
 ![aa](https://user-images.githubusercontent.com/46929424/54473383-10765800-47fd-11e9-92b8-477a42dfe0a1.png)
 
-### Door and Arm  unit:(Sub system 3)
+## Door and Arm  unit:(Sub system 3)
+
+## 3D MODEL:
+
+
+
+### FLOW CHART:
 
 ![ss](https://user-images.githubusercontent.com/46929424/54108623-72504f80-4402-11e9-993d-8fa2041a3587.png)
 
-
-
-## CIRCUIT DIAGRAM:
-
-### Controlling and Chasis unit:(Sub system 1)
-
-
-
-### Switch and Sliding unit:(Sub system 2)
-
-![aa](https://user-images.githubusercontent.com/46929424/54473383-10765800-47fd-11e9-92b8-477a42dfe0a1.png)
-
-
-### Door and Arm  unit:(Sub system 3)
+### CIRCUIT DIAGRAM:
 
 ![CD3](https://user-images.githubusercontent.com/46929424/54106771-31097100-43fd-11e9-9552-c22e3a4b3546.png)
