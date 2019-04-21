@@ -2,7 +2,7 @@
 
 ## 3D MODEL:
 
-
+![aa](https://user-images.githubusercontent.com/46916540/56473539-317c3980-648a-11e9-8e9c-44c423ade64e.png)
 
 ## FLOW CHART:
 
