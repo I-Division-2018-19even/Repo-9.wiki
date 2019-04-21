@@ -1,12 +1,16 @@
-### Controlling and Chasis unit:(Sub system 1)
+## Controlling and Chasis unit:(Sub system 1)
 
-## 3D MODEL:
+### 3D MODEL:
 
 ![aa](https://user-images.githubusercontent.com/46916540/56473539-317c3980-648a-11e9-8e9c-44c423ade64e.png)
 
-## FLOW CHART:
+### FLOW CHART:
 
 ![gg](https://user-images.githubusercontent.com/46929424/54473401-3b60ac00-47fd-11e9-84e3-38e3738a8fa8.png)
+
+### CIRCUIT DIAGRAM:
+
+![vv](https://user-images.githubusercontent.com/46929424/54473371-00f70f00-47fd-11e9-8f26-9265f06885a6.png)
 
 ### Switch and Sliding unit:(Sub system 2)
 
@@ -22,7 +26,7 @@
 
 ### Controlling and Chasis unit:(Sub system 1)
 
-![vv](https://user-images.githubusercontent.com/46929424/54473371-00f70f00-47fd-11e9-8f26-9265f06885a6.png)
+
 
 ### Switch and Sliding unit:(Sub system 2)
 
