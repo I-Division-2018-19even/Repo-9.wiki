@@ -10,3 +10,5 @@
 
 ## TOTAL CIRCUIT
 
+![K](https://user-images.githubusercontent.com/46929424/56481643-b93f6380-64dd-11e9-96c2-8de06a64786a.png)
+
