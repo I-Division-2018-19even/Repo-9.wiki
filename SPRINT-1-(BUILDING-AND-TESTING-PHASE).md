@@ -86,7 +86,7 @@ void loop() {
 ````````
 
 
-### Functionality Test:
+### Fuctionality Test:
 
-Functions|Planned Inputs|Test Procedure|Expected outputs|Actual outputs after testing
--|-|-|-|-
+Functions|Planned Inputs|Test Procedure|Expected Outputs|Actual Outputs after testing|Pass/Fail
+-|-|-|-|-|-
