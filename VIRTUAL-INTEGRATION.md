@@ -28,9 +28,10 @@ Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE 
 9.Screws|Metal|5mm,25mm|20|-
 10.|L-clamp|Metal and Metal sheet|For attaching slides|20||-
 11.|Hinge|Metal and Metal sheet|for lid|1|-
-12.|Stepper motor|-|Nema A4988|1|-
-13.|Servo motor|-|Tower Pro MG-995|1|-
-14.|Pulleys|-|5V DC|For belt drive|2|-
-15.|Nylon rod|-|14mm diameter|1|-
-16.| Hollow Pipe|Aluminium|29cm|2|-
-17.|Motor Clamp|Metal|-|1|-
+12.|Stepper motor|-|Nema 17|1|-
+13.|Stepper motor driver|-|A4988|1|-
+14.|Servo motor|-|Tower Pro MG-995|1|-
+15.|Pulleys|-|5V DC|For belt drive|2|-
+16.|Nylon rod|-|14mm diameter|1|-
+17.| Hollow Pipe|Aluminium|29cm|2|-
+18.|Motor Clamp|Metal|-|1|-
