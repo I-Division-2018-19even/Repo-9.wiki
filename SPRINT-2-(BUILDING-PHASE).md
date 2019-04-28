@@ -5,7 +5,7 @@
 
 ### Fabrication Plan:
 
-## Sub system 2:
+ Sub system 2:
 
 -|sub system 1|sub system 3
 -|-|-
