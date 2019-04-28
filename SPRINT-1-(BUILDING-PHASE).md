@@ -13,6 +13,22 @@
 
 ### Interaction Plan Aspect details:
 
+Sub system 1:
+
+-|sub system 2|sub system 3
+-|-|-
+**Energy interaction**|1|0
+**Data interaction**|1|0
+**Material interaction**|0|0
+**Spatial interaction**|0|0
+
+### Explanation:
+
+Between Transmission and entertaining unit and Sliding unit: there is energy and data interaction between these two units.
+
+Between Transmission and entertaining unit and Door and arm unit: No interaction between these two units.
+
+
 ### Program:(For Audio)
 
 ````````void setup() {
