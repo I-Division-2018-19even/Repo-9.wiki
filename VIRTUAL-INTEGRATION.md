@@ -22,7 +22,7 @@ Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE 
 3.|speaker|Magnet,plastic,metal|8 ohm,5Volt|1|-
 4.|Micro Controller|Arduino Board|ARDUINO MEGA 2560|1|-
 5.|Jumper wires|copper and plastic|50mm wires|-|-
-6.|Acrylic Sheet|-|tough 25.25cm*25cm ,25.25cm*37.5cm ,37.5cm*25cm|2,2,1 pieces|Sanding,Drilling,Polishing
+6.|Acrylic Sheet|-|tough 25.25cm*25cm,25.25cm*37.5cm ,37.5cm*25cm|2,2,1 pieces|Sanding,Drilling,Polishing
 7.|Bolt|Metal|5mm,37.5mm(1.5 in)|30|-
 8.|Nut|Metal|5mm|30|-
 9.Screws|Metal|5mm,25mm|20|-
