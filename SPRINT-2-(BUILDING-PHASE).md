@@ -5,6 +5,22 @@
 
 ### Fabrication Plan:
 
+## Sub system 2:
+
+-|sub system 1|sub system 3
+-|-|-
+**Energy interaction**|1|1
+**Data interaction**|1|1
+**Material interaction**|0|0
+**Spatial interaction**|0|0
+
+###  Explanation:
+
+Between Sliding unit and Transmission and entertaining unit: There is energy and data interaction between these two units.
+
+Between Sliding unit and Door and arm unit: There is energy and data interaction between these two units.
+
+
 ### Interaction Aspect Details:
 
  Sub system 2:
