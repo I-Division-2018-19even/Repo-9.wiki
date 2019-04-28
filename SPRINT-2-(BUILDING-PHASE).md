@@ -5,6 +5,8 @@
 
 ### Fabrication Plan:
 
+### Interaction Aspect Details:
+
  Sub system 2:
 
 -|sub system 1|sub system 3
@@ -20,8 +22,6 @@ Between Sliding unit and Transmission and entertaining unit: There is energy and
 
 Between Sliding unit and Door and arm unit: There is energy and data interaction between these two units.
 
-
-### Interaction Aspect Details:
 
 ### Program:
 
