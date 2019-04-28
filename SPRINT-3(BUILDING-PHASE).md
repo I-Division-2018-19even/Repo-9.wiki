@@ -6,6 +6,24 @@
 
 ### Interaction aspect details:
 
+## Sub system 3:
+
+-|sub system 1|sub system 2
+-|-|-
+**Energy interaction**|0|1
+**Data interaction**|0|1
+**Material interaction**|0|0
+**Spatial interaction**|0|0
+
+### Explanation: 
+
+Between Door and arm unit and Transmission and entertaining unit: No interaction between these two units.
+
+Between Door and arm unit and sliding unit:  There is energy and data interaction between these two units.
+
+
+
+
 
 ### Program:
 
