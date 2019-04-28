@@ -16,7 +16,7 @@
 ## BILL OF MATERIALS
 
 Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED
--|-|-|-|-
+-|-|-|-|-|-
 1.|Foam sheet|-|tough(70cm*15cm)|1 piece|Drilling
 2.|single pole double throw switch|metal|-|5|-
 3.|speaker|Magnet,plastic,metal|8 ohm,5Volt|1|-
