@@ -8,3 +8,39 @@
 ### Interaction Aspect Details:
 
 ### Program:
+
+`const int steppin=10;
+const int dirpin=11;
+void setup() {
+  pinMode(steppin,OUTPUT);//step
+  pinMode(dirpin,OUTPUT);//dir
+  // put your setup code here, to run once:
+
+}
+
+void loop() {
+   digitalWrite(dirpin,HIGH);    //step forward
+    for(int x=0;x<400;x++)
+    {
+      digitalWrite(steppin,HIGH);
+      delayMicroseconds(400);
+      digitalWrite(steppin,LOW);
+      delayMicroseconds(800);
+    }
+    delay(100);
+    
+   
+    
+    digitalWrite(dirpin,LOW);    //step backward
+    for(int x=0;x<400;x++)
+    {
+      digitalWrite(steppin,HIGH);
+      delayMicroseconds(400);
+      digitalWrite(steppin,LOW);
+      delayMicroseconds(800);
+    }
+    
+    delay(100);
+  // put your main code here, to run repeatedly:
+
+}`
