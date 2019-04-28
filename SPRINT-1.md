@@ -57,7 +57,7 @@ void loop() {
          delayMicroseconds(300);
          digitalWrite(3,LOW);
          delayMicroseconds(50);
-       }
+       }``
        for(int i=0;i<900;i++)
        {
          digitalWrite(3,HIGH);
