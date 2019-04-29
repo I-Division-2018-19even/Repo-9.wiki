@@ -5,6 +5,20 @@
 
 ### Fabrication Plan:
 
+part|off the shelf/custom made/hand crafted part|type of material|fabrication process needed
+-|-|-|-
+1.|stepper motor|Nema 17|-
+2.|rod|10mm aluminium rod|cutting and drilling
+3.|L clamp|11"x2 aluminium|cutting and drilling
+4.|switch|metal and plastic|-
+5.|switch strip|acrylic sheet|laser cutting
+6.|spacer|12mm aluminium rod|cutting
+7.|free wheel|aluminium|-
+8.|base|plywood|cutting
+9.|stepper motor driver|A4988|-
+10.|timing belt|-|cutting
+11.|pulley|aluminium|-
+
 ## Sub system 2:
 
 -|sub system 1|sub system 3
