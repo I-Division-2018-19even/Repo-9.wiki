@@ -4,6 +4,13 @@
 
 ### Fabrication plan:
 
+part|off the shelf/custom made/hand crafted part|type of material|fabrication process needed
+-|-|-|-
+1.|servo motor|MG995|-
+2.|arm|nylon rod/foam sheet|cutting and drilling
+3.|L clamp|1" L clamp|cutting
+4.|base|plywood|cutting
+5.|hinge|metal|-
 ### Interaction aspect details:
 
 ## Sub system 3:
