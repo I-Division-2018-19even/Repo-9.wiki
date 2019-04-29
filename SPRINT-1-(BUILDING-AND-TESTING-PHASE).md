@@ -11,6 +11,17 @@
 
 ### Fabrication plan:
 
+Sl. No.|off the shelf part/custom made/hand crafted part|type of material|fabrication process needed
+-|-|-|-
+1.|Box|Acrylic sheet 4mm|Laser cutting
+2.|clamp|1"steel L clamp|cutting and drilling
+3.|arduino controller|semiconductor|-
+4.|resistor|metal|-
+5.|IC|semiconductor|-
+6.|speaker|metal and plastic|-
+7.|transistor|semiconductor|-
+8.|jumper cables|metal|-
+
 ### Interaction Plan Aspect details:
 
 Sub system 1:
