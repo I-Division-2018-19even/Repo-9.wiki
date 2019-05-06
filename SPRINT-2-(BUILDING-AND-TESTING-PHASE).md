@@ -98,4 +98,4 @@ void loop() {
 
 Planned Inputs for the functions|Test Procedure|Expected Outputs|Actual Outputs after testing|Pass/Fail
 -|-|-|-|-
-uploading code of stepper motor|ON the switch|when switch is ON the slider should move according to the given position|slider moves according to the position|ON
+uploading code of stepper motor|ON the switch|when switch is ON the slider should move according to the given position|slider moves according to the position|PASS
