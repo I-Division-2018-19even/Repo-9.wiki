@@ -5,7 +5,7 @@
 
 ## TOTAL FLOW CHART
 
-![l](https://user-images.githubusercontent.com/46929424/56481623-a593fd00-64dd-11e9-8cd2-e02ea8c29bc1.png)
+![ffc](https://user-images.githubusercontent.com/46929424/57206451-68526380-6fe3-11e9-977a-f85af2a22851.png)
 
 
 ## TOTAL CIRCUIT
