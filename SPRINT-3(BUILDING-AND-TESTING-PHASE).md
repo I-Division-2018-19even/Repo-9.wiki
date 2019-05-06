@@ -57,4 +57,4 @@ void loop() {
 
 Planned Inputs for Functions|Test Procedure|Expected Outputs|Actual Outputs after testing|Pass/Fail
 -|-|-|-|-
-uploading the code|ON the switch,robotic arm will off the switch|switch should off by robotic arm|robotic arm off the switch according to the position of switch
+uploading the code|ON the switch,robotic arm will off the switch|switch should off by robotic arm|robotic arm off the switch according to the position of switch|PASS
