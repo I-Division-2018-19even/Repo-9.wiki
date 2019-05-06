@@ -12,6 +12,22 @@
 
 ![vv](https://user-images.githubusercontent.com/46929424/54473371-00f70f00-47fd-11e9-8f26-9265f06885a6.png)
 
+### BILL OF MATERIALS:
+
+Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED
+-|-|-|-|-|-
+1.|Foam sheet|-|tough(70cm*15cm)|1 piece|Drilling
+2.|speaker|Magnet,plastic,metal|8 ohm,5Volt|1|-
+3.|Micro Controller|Arduino Board|ARDUINO MEGA 2560|1|-
+4.|Jumper wires|copper and plastic|50mm wires|-|-
+5.|Acrylic Sheet|-|tough 25.25cm*25cm ,25.25cm*37.5cm ,37.5cm*25cm|2,2,1 pieces|Sanding,Drilling,Polishing
+6.|Bolt|Metal|5mm,37.5mm(1.5 in)|30|-
+7.|Nut|Metal|5mm|30|-
+8.Screws|Metal|5mm,25mm|20|-
+9.|L-clamp|Metal and Metal sheet|For attaching slides|20||-
+10.|Hinge|Metal and Metal sheet|for lid|1|-
+
+
 ## Switch and Sliding unit:(Sub system 2)
 
 ### 3D MODEL:
