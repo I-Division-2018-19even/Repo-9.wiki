@@ -101,4 +101,4 @@ void loop() {
 
 Planned Inputs for the function|Test Procedure|Expected Outputs|Actual Outputs after testing|Pass/Fail
 -|-|-|-|-
-Voltage supply and code|uploading the code by providing voltage supply|when switch is on ,audio gets on|audio gets on when switch gets on|PASS
+Voltage supply and code|uploading the code by providing voltage supply|when switch is on ,audio gets on|audio gets on when switch is on|PASS
