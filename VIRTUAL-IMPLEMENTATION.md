@@ -79,12 +79,12 @@ Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE 
 Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED
 -|-|-|-|-|-
 1.|Foam sheet|-|tough(70cm*15cm)|1 piece|Drilling
-4.|Micro Controller|Arduino Board|ARDUINO MEGA 2560|1|-
-5.|Jumper wires|copper and plastic|50mm wires|-|-
-6.|Acrylic Sheet|-|tough|1 piece|Sanding,Drilling,Polishing
-7.|Bolt|Metal|5mm,37.5mm(1.5 in)|30|-
-8.|Nut|Metal|5mm|30|-
-9.|Screws|Metal|5mm,25mm|20|-
-10.|L-clamp|Metal and Metal sheet|For attaching slides|20||-
-11.|Hinge|Metal and Metal sheet|for lid|1|-
-14.|Servo motor|-|Tower Pro MG-995|1|-
+2.|Micro Controller|Arduino Board|ARDUINO MEGA 2560|1|-
+3.|Jumper wires|copper and plastic|50mm wires|-|-
+4.|Acrylic Sheet|-|tough|1 piece|Sanding,Drilling,Polishing
+5.|Bolt|Metal|5mm,37.5mm(1.5 in)|30|-
+6.|Nut|Metal|5mm|30|-
+7.|Screws|Metal|5mm,25mm|20|-
+8.|L-clamp|Metal and Metal sheet|For attaching slides|20||-
+9.|Hinge|Metal and Metal sheet|for lid|1|-
+10.|Servo motor|-|Tower Pro MG-995|1|-
