@@ -2,6 +2,8 @@
 
 ### Sub system photo:
 
+![arm](https://user-images.githubusercontent.com/46929424/57204866-1ce68800-6fd8-11e9-983f-c0eeaa2541b7.jpeg)
+
 ### Fabrication plan:
 
 part|off the shelf/custom made/hand crafted part|type of material|fabrication process needed
