@@ -6,7 +6,7 @@
 
 ### FLOW CHART:
 
-![gg](https://user-images.githubusercontent.com/46929424/54473401-3b60ac00-47fd-11e9-84e3-38e3738a8fa8.png)
+
 
 ### CIRCUIT DIAGRAM:
 
