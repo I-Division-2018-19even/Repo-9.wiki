@@ -12,7 +12,7 @@
 
 ![vv](https://user-images.githubusercontent.com/46929424/54473371-00f70f00-47fd-11e9-8f26-9265f06885a6.png)
 
-### BILL OF MATERIALS:
+### BILL OF MATERIALS 1:
 
 Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED
 -|-|-|-|-|-
@@ -42,6 +42,24 @@ Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE 
 
 ![aa](https://user-images.githubusercontent.com/46929424/54473383-10765800-47fd-11e9-92b8-477a42dfe0a1.png)
 
+### BILL OF MATERIALS 2:
+
+Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED
+-|-|-|-|-|-
+1.|single pole double throw switch|metal|-|5|-
+2.|Micro Controller|Arduino Board|ARDUINO MEGA 2560|1|-
+3.|Jumper wires|copper and plastic|50mm wires|-|-
+4.|Acrylic Sheet|-|tough |1 pieces|Sanding,Drilling,Polishing
+5.|Bolt|Metal|5mm,37.5mm(1.5 in)|30|-
+6.|Nut|Metal|5mm|30|-
+7.|Screws|Metal|5mm,25mm|20|-
+8.|Stepper motor|-|Nema 17|1|-
+9.|Stepper motor driver|-|A4988|1|-
+10.|Pulleys|-|5V DC|For belt drive|2|-
+11.| Hollow Pipe|Aluminium|29cm|2|-
+12.|Motor Clamp|Metal|-|1|-
+
+
 ## Door and Arm  unit:(Sub system 3)
 
 ## 3D MODEL:
@@ -55,3 +73,18 @@ Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE 
 ### CIRCUIT DIAGRAM:
 
 ![CD3](https://user-images.githubusercontent.com/46929424/54106771-31097100-43fd-11e9-9552-c22e3a4b3546.png)
+
+### BILL OF MATERIALS 3:
+
+Sl.NO.|PARTS NAME|MATERIAL FROM WHICH THE PART IS MADE OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED
+-|-|-|-|-|-
+1.|Foam sheet|-|tough(70cm*15cm)|1 piece|Drilling
+4.|Micro Controller|Arduino Board|ARDUINO MEGA 2560|1|-
+5.|Jumper wires|copper and plastic|50mm wires|-|-
+6.|Acrylic Sheet|-|tough|1 piece|Sanding,Drilling,Polishing
+7.|Bolt|Metal|5mm,37.5mm(1.5 in)|30|-
+8.|Nut|Metal|5mm|30|-
+9.|Screws|Metal|5mm,25mm|20|-
+10.|L-clamp|Metal and Metal sheet|For attaching slides|20||-
+11.|Hinge|Metal and Metal sheet|for lid|1|-
+14.|Servo motor|-|Tower Pro MG-995|1|-
