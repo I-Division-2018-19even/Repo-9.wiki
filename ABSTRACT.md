@@ -1,6 +1,6 @@
-## PROBLEM DEFINITION:
 
-Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be cuboid in shape has the dimensions of 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
+
+Design an innovative useless machine as an entertainment source in a company work place, which should be entertaining in the way of stress relieving, interactive, safe and portable, which should be cuboid in shape has the dimensions less than 10"x15"x10" .And the cost of machine should not exceed rupees four thousand. It should be user friendly. Machine should respond quickly to the user and machine should include audio, comics for entertaining.
 
 A useless machine is a device which has function but no direct purpose.It may be intended to make a philosophical point,as an amusing engineering "hack",or as an intellectual joke.Devices which have no function or which malfunction are not to be considered to be "Useless Machines".The most well known "useless machines" are those inspired by Marvin Minsky's design,in which the device's sole function is to switch itself off by operating its own "off" switch.More elaborate devices and novelty toys,having some obvious function or entertainment value,have been based on these simple "useless machines".
 
